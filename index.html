@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sound that moves with you. Explore headphones and audio gear.">
+  <title>boAt Sound Store — Feel Every Beat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" data-page="home" aria-label="boAt home">bo<span>At</span><i>.</i></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#" data-page="home" class="nav-link active">Home</a>
+      <a href="#" data-page="products" class="nav-link">Products</a>
+      <a href="#about" data-page="home" class="nav-link">About</a>
+      <a href="#contact" data-page="home" class="nav-link">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Show search">⌕</button>
+      <button class="cart-link" data-page="cart" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="homePage" class="page active">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse"></span> MADE FOR THE MUSIC IN YOU</p>
+          <h1>TURN UP<br>THE <em>FEEL.</em></h1>
+          <p class="hero-text">Big sound. Bold style. Your world, on your frequency. Find the audio gear that moves with you.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-red" data-page="products">Explore products <span>↗</span></button>
+            <a class="text-link" href="#featured">Discover the range <span>↓</span></a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>10+</strong><small>Audio picks</small></div>
+            <div><strong>24/7</strong><small>Good vibes</small></div>
+            <div><strong>100%</strong><small>Your rhythm</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-glow"></div>
+          <div class="hero-product" aria-label="Illustration of rotating wireless headphones">
+            <div class="headphone-art">
+              <div class="headband"></div>
+              <div class="earcup left"><span></span></div>
+              <div class="earcup right"><span></span></div>
+              <div class="headband-inner"></div>
+            </div>
+          </div>
+          <div class="float-tag tag-top"><span class="tag-dot"></span> DEEP BASS</div>
+          <div class="float-tag tag-bottom">FEEL EVERY BEAT <b>♫</b></div>
+          <div class="hero-index">01 <span>/</span> 03</div>
+        </div>
+        <div class="hero-bottom-label">WIRELESS FREEDOM · UNLIMITED SOUND</div>
+      </section>
+
+      <section class="category-strip section-wrap">
+        <div><p class="eyebrow">FIND YOUR SOUND</p><h2>Pick your <em>vibe.</em></h2></div>
+        <div class="category-pills">
+          <button class="category-pill selected" data-category="All">All gear <span>↗</span></button>
+          <button class="category-pill" data-category="Headphones">Headphones</button>
+          <button class="category-pill" data-category="Earbuds">Earbuds</button>
+          <button class="category-pill" data-category="Gaming">Gaming</button>
+          <button class="category-pill" data-category="Neckband">Neckbands</button>
+        </div>
+      </section>
+
+      <section id="featured" class="section-wrap featured-section">
+        <div class="section-heading"><div><p class="eyebrow">THE CROWD FAVOURITES</p><h2>Sound picks <em>for you.</em></h2></div><button class="arrow-link" data-page="products">View all products <span>↗</span></button></div>
+        <div class="product-grid" id="featuredGrid"></div>
+      </section>
+
+      <section class="promo-band">
+        <div class="promo-content"><p class="eyebrow">YOUR SOUND. YOUR RULES.</p><h2>GOOD SOUND<br>IS A <em>MOOD.</em></h2><p>Find your next everyday essential and make every moment sound better.</p><button class="btn btn-light" data-page="products">Shop the collection ↗</button></div>
+        <div class="promo-orb">♫</div>
+      </section>
+      <section id="about" class="about-section section-wrap"><p class="eyebrow">ABOUT THE EXPERIENCE</p><h2>Built around <em>your beat.</em></h2><p>This is a frontend sample storefront concept for exploring audio products. Browse the collection, add favourites to your bag and try the demo checkout flow.</p></section>
+      <footer id="contact" class="footer"><a class="brand" href="#" data-page="home">bo<span>At</span><i>.</i></a><p>Sound on. World off.</p><div><a href="mailto:hello@example.com">Contact</a><a href="#" data-page="products">Shop</a><a href="#" data-page="cart">Your cart</a></div><small>© 2026 Sound Store demo. Independent sample project.</small></footer>
+    </section>
+
+    <section id="productsPage" class="page inner-page">
+      <div class="page-intro"><p class="eyebrow">THE SOUND COLLECTION</p><h1>Find your <em>frequency.</em></h1><p>Ten picks. One perfect soundtrack for your day.</p></div>
+      <div class="catalog-toolbar">
+        <div class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Search audio gear..." aria-label="Search products"></div>
+        <select id="categoryFilter" aria-label="Filter by category"><option value="All">All categories</option><option>Headphones</option><option>Earbuds</option><option>Gaming</option><option>Neckband</option></select>
+        <select id="sortFilter" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="name">Name: A to Z</option></select>
+      </div>
+      <p class="result-count" id="resultCount"></p>
+      <div class="product-grid catalog-grid" id="productGrid"></div>
+    </section>
+
+    <section id="detailsPage" class="page inner-page">
+      <button class="back-link" data-page="products">← Back to products</button>
+      <div id="productDetails"></div>
+    </section>
+
+    <section id="cartPage" class="page inner-page">
+      <div class="page-intro compact"><p class="eyebrow">YOUR BAG</p><h1>Good choice. <em>Great sound.</em></h1><p>Review your picks before checkout.</p></div>
+      <div id="cartContent"></div>
+    </section>
+
+    <section id="checkoutPage" class="page inner-page">
+      <button class="back-link" data-page="cart">← Back to cart</button>
+      <div class="checkout-layout">
+        <div class="checkout-form-wrap">
+          <p class="eyebrow">ALMOST YOURS</p><h1>Delivery <em>details.</em></h1>
+          <p class="muted">Enter your details to place this demo order.</p>
+          <form id="checkoutForm" class="checkout-form">
+            <label>Full name<input name="name" type="text" placeholder="Your full name" required minlength="2"></label>
+            <label>Phone number<input name="phone" type="tel" placeholder="10-digit mobile number" required pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number"></label>
+            <label>Email address <span class="optional">(optional)</span><input name="email" type="email" placeholder="you@example.com"></label>
+            <label>House / Street address<textarea name="address" rows="3" placeholder="House number, street, area" required minlength="8"></textarea></label>
+            <div class="form-row"><label>City<input name="city" type="text" placeholder="City" required></label><label>PIN code<input name="pincode" type="text" inputmode="numeric" pattern="[0-9]{6}" placeholder="6-digit PIN" required></label></div>
+            <label class="payment-label">Payment method<select name="payment"><option>Cash on Delivery (demo)</option><option>UPI (demo only)</option><option>Card (demo only)</option></select></label>
+            <p class="form-note">Demo only: no payment is collected and no real order is sent.</p>
+            <button class="btn btn-red full-btn" type="submit">Place demo order <span>↗</span></button>
+          </form>
+        </div>
+        <aside class="order-summary" id="checkoutSummary"></aside>
+      </div>
+    </section>
+
+    <section id="successPage" class="page inner-page success-page">
+      <div class="success-icon">✓</div><p class="eyebrow">ORDER CONFIRMED</p><h1>You're all <em>set!</em></h1>
+      <p class="success-copy">Your demo order has been placed successfully. Thanks for choosing your next soundtrack.</p>
+      <div class="order-number" id="orderNumber"></div>
+      <div id="successDetails" class="success-details"></div>
+      <button class="btn btn-red" data-page="products">Continue shopping ↗</button>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

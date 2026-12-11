@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e9edf3"/></linearGradient>
+    <filter id="s"><feGaussianBlur stdDeviation="10"/></filter></defs>
+    <rect width="400" height="400" rx="32" fill="url(#bg)"/>
+    <ellipse cx="200" cy="320" rx="125" ry="18" fill="#111827" opacity=".18" filter="url(#s)"/>
+    <g transform="translate(0 4)" fill="#ef4444" stroke="#171717" stroke-width="5" stroke-linejoin="round">
+        <rect x="92" y="100" width="216" height="132" rx="58" opacity=".16"/>
+        <path d="M118 115 C80 78 52 110 68 151 L95 207 Q110 230 130 211 L150 184 L150 143Z"/>
+        <path d="M282 115 C320 78 348 110 332 151 L305 207 Q290 230 270 211 L250 184 L250 143Z"/>
+        <rect x="55" y="215" width="290" height="100" rx="42"/>
+        <path d="M92 215 L92 170 Q92 140 119 140 Q146 140 146 170 L146 215" fill="#f8fafc"/>
+        <path d="M254 215 L254 170 Q254 140 281 140 Q308 140 308 170 L308 215" fill="#f8fafc"/>
+        <circle cx="119" cy="172" r="9" fill="#ef4444" stroke="none"/><circle cx="281" cy="172" r="9" fill="#ef4444" stroke="none"/>
+        </g>
+    <text x="200" y="365" font-family="Arial" font-size="17" font-weight="700" fill="#334155" text-anchor="middle">Airdopes 141</text>
+    </svg>
